@@ -1,0 +1,112 @@
+/* Container */
+.chat-container {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  background-color: #121212;
+  color: #f5f5f5;
+  font-family: Arial, sans-serif;
+}
+
+/* Messages area */
+.chat-messages {
+  flex: 1;
+  
+  padding: 20px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+/* Message wrapper */
+.chat-message {
+  max-width: 70%;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Received messages */
+.chat-message.received {
+  align-self: flex-start;
+  text-align: left;
+}
+
+.chat-message.received .chat-bubble {
+  background: #1e1e1e;
+  color: #f5f5f5;
+  border-radius: 12px 12px 12px 0;
+}
+
+/* Sent messages */
+.chat-message.sent {
+  align-self: flex-end;
+  text-align: right;
+}
+
+.chat-message.sent .chat-bubble {
+  background: #ffc107;
+  color: #121212;
+  border-radius: 12px 12px 0 12px;
+}
+
+/* Sender name (for received) */
+.chat-sender {
+  font-size: 0.8em;
+  font-weight: bold;
+  color: #b0b0b0;
+  margin-bottom: 4px;
+  margin-left: 4px;
+}
+
+/* Bubble */
+.chat-bubble {
+  padding: 12px 16px;
+  word-wrap: break-word;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+}
+
+/* Input bar */
+.chat-input-bar {
+  display: flex;
+  align-items: flex-end;
+  padding: 10px;
+  border-top: 1px solid #333;
+  background-color: #1a1a1a;
+}
+
+/* Resizable input */
+.chat-input {
+  flex: 1;
+  resize: none;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #333;
+  background-color: #2a2a2a;
+  color: #f5f5f5;
+  font-size: 1em;
+  max-height: 150px;
+  overflow-y: auto;
+}
+
+/* Send button */
+.send-button {
+  background-color: #ffc107;
+  border: none;
+  border-radius: 50%;
+  margin-left: 10px;
+  padding: 12px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.3s;
+}
+
+.send-button:hover {
+  background-color: #e0a800;
+}
+
+.send-button svg {
+  color: #121212;
+}

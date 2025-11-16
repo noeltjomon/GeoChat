@@ -1,0 +1,37 @@
+/* ========== Overall Layout Container ========== */
+:root{
+  --bg: #121212;
+  --card: #1e1e1e;
+  --muted: #2a2a2a;
+  --accent: #ffc107;
+  --accent-dark: #e0a800;
+  --text: #f5f5f5;
+  --subtext: #b0b0b0;
+  --max-content-width: 1200px;
+}
+
+
+.layout-container {
+  display: flex;
+  height: 100%;           /* full viewport height */
+  width: 100%;
+  background-color: var(--bg);
+  color: var(--text);
+  overflow: hidden;
+  font-family: Arial, sans-serif;
+  box-sizing: border-box;
+}
+
+
+
+
+/* Page content below navbar */
+.page-content {
+  flex:1;
+  height:calc(100vh-70px);
+  margin-top: 70px;
+  margin-left: 250px;
+  overflow-y: auto;
+  background-color: #121212;
+  color: #f5f5f5;
+}

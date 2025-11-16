@@ -1,0 +1,9 @@
+port: 7880
+rtc:
+  port_range_start: 50000
+  port_range_end: 60000
+turn:
+  udp_port: 3478
+  tls_port: 5349
+keys:
+  mykey: mysecret

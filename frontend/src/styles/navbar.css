@@ -1,0 +1,69 @@
+/* Navbar container */
+.navbar {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #1e1e1e;
+  height:70px;
+  padding: 15px 30px;
+  border-bottom: 2px solid #2a2a2a;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.5);
+  font-family: Arial, sans-serif;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+  box-sizing: border-box; /* Add this line */
+  overflow-x: auto;       /* Add this line */
+}
+
+/* App name / logo */
+.navbar-logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #ffc107; /* Yellow accent */
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.navbar-logo:hover {
+  color: #e0a800; /* Darker yellow */
+}
+
+/* Right-side container */
+.navbar-right {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+/* Username */
+.navbar-username-locality {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #f5f5f5;
+}
+
+/* Logout button */
+.navbar-logout {
+  padding: 8px 14px;
+  border: none;
+  border-radius: 6px;
+  background-color: #ffc107; /* Yellow button */
+  color: #121212; /* Dark text */
+  font-weight: bold;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.navbar-logout:hover {
+  background-color: #e0a800; /* Darker yellow */
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  
+}
